@@ -1,1 +1,1 @@
-Aiming to cultivate the craft of programming.
+Programming is a craft.
